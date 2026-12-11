@@ -1,0 +1,17 @@
+Light Fantasy II (Super Famicom) - English translation v1.0 - SHA-1 checksums
+
+The release download
+8a8d01f4d1a06c6100ed2f3745b15d2eb3bc9730  LightFantasyII-EN-v1.0.zip
+
+The patch inside the zip, 310,562 bytes
+661d5b5162b54e9784527f7b5a9d6b439c1bcc73  LightFantasyII-EN-v1.0.bps
+
+Your ROM before patching: Light Fantasy II (Japan), No-Intro, no header, 2,097,152 bytes
+f96b9ca521ac6a98f6b0fa0b36f9281dd801f920  SHA-1
+2f0f72202398e2214a8fb9ff55072b72          MD5
+D8F1BF0E                                  CRC32
+
+Your ROM after patching, 4,194,304 bytes
+27dc836e48fe00c2cf4626fcc76b601d436279f4  SHA-1
+8c9e805fef1a1d2cd6b77df9e6f30e0c          MD5
+B6FAD419                                  CRC32
